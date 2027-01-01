@@ -1,0 +1,22 @@
+User-agent: Amazonbot
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: Claude-SearchBot
+User-agent: ClaudeBot
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: FacebookBot
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: ImagesiftBot
+User-agent: meta-externalagent
+User-agent: meta-webindexer
+User-agent: OAI-SearchBot
+User-agent: omgili
+User-agent: PerplexityBot
+User-agent: PetalBot
+Disallow: /
+
+User-agent: *
+Allow: /
